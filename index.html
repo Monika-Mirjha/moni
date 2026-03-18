@@ -1,0 +1,112 @@
+<html>
+<head>
+<title>PRACTICAL</title>
+</head>
+<body>
+<h1>PRACTICAL</h1>
+<script>
+document.write("<b> EVEN ODD NUMBER</b>");
+let num = 18;
+if(num%2==0){
+  document.write("<br><br>Even number is :",num);
+}
+else{
+   document.write("<br><br>Odd number is :",num);
+}
+
+document.write("<br><br><br><b>LARGE NUMBER</b>");
+let num1 = 10;
+let num2 = 11;
+let num3 = 15;
+if(num1>num2 && num1>num3){
+   document.write("<br><br>The large number is num1 :",num1);
+}
+else if(num2>num1 && num2>num3){
+       document.write("<br><br>The large number is num2 :",num2);
+}
+else{
+     document.write("<br><br>The large number is num3 :",num3);
+}
+
+document.write("<br><br><br><b>THIS NUMBER IS POSITIVE, NEGATIVE, ZERO</b>");
+let number = 20;
+if(number>0){
+  document.write("<br><br>The number is Positive");
+}
+else if(number<0){
+       document.write("<br><br>The number is Negative");
+}
+else{
+    document.write("<br><br>Zero");
+}
+
+document.write("<br><br><br><b> YOU ARE ELIGIBLE & NOT ELIGIBLE</B>");
+let Age = 17;
+if(Age>18){
+   document.write("<br><br>You are Eligible");
+}
+else if(Age==18){
+       document.write("<br><br>Eligible!");
+}
+else{
+    document.write("<br><br>You are not Eligible");
+}
+
+document.write("<br><br><br><b>1 TO 10 PRINT USE FOR LOOP</b>");
+for(let a = 1; a <= 10; a++){
+    document.write("<br>",a);
+}
+document.write("<br><br><br><b>MULTIPLICATION TABLE PRINT</b>")
+let num01 = 15;
+for(let i=1; i<=10; i++){
+    document.write("<br>",num01,"x",i, "=",num01*i);
+}
+document.write("<br><br><br><b>SUM OF NUMBERS FROM 1 TO 10 </b>");
+let n = 10;
+let sum = 0;
+for(let i = 1; i<=n; i++){
+   sum = sum+i
+}
+document.write("<br><br>Sum = ",sum);
+
+document.write("<br><br><br><b>ADD TWO NUMBERS</b>");
+function add(a1,b1){
+     return a1+b1
+}
+document.write("<br><br>Add Two no = ",add(10,30));
+
+
+document.write("<br><br><br><b>PRINT PRIME NUMBER & NOT PRIME NUMBER</b>");
+function prime(n1){
+let count = 0;
+
+for(let i = 1; i<=n1; i++){
+    if(n1%2==0){
+    count++;
+  }
+}
+if (n1%2 == 0){
+    document.write("<br><br> Prime number!");
+}
+else{
+     document.write("<br><br> Not prime number!");
+ } 
+}
+prime(11);
+
+
+document.write("<br><br><br><b>SQUARE NUMBER</b>");
+function square(num4){
+    return num4*num4
+}
+document.write("<br><br>",square(5));
+ document.write("<br><br><br><b>FACTORIAL NUMBER</b>");
+let num5 = 5;
+let fact = 1;
+for(let i=1; i<=num5; i++){
+   fact = fact*i
+}
+document.write("<br><br> Factorial number ",num5,"=",fact);
+</script>
+</body>
+</html>
